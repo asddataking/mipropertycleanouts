@@ -1,4 +1,8 @@
 {
+  "framework": null,
+  "installCommand": "echo redirects-only",
+  "buildCommand": "echo redirects-only",
+  "outputDirectory": "redirect-site",
   "redirects": [
     {
       "source": "/",
