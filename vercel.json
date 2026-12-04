@@ -191,12 +191,12 @@
     },
     {
       "source": "/areas/richmond",
-      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "destination": "https://www.getjunkcommand.com/service-areas/richmond",
       "statusCode": 301
     },
     {
       "source": "/areas/richmond/",
-      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "destination": "https://www.getjunkcommand.com/service-areas/richmond",
       "statusCode": 301
     },
     {
@@ -291,22 +291,22 @@
     },
     {
       "source": "/areas/richmond/property-cleanouts",
-      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "destination": "https://www.getjunkcommand.com/service-areas/richmond",
       "statusCode": 301
     },
     {
       "source": "/areas/richmond/property-cleanouts/",
-      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "destination": "https://www.getjunkcommand.com/service-areas/richmond",
       "statusCode": 301
     },
     {
       "source": "/areas/richmond/hoarding-cleanouts",
-      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "destination": "https://www.getjunkcommand.com/service-areas/richmond",
       "statusCode": 301
     },
     {
       "source": "/areas/richmond/hoarding-cleanouts/",
-      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "destination": "https://www.getjunkcommand.com/service-areas/richmond",
       "statusCode": 301
     },
     {
