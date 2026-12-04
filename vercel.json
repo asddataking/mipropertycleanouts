@@ -1,0 +1,358 @@
+{
+  "framework": null,
+  "installCommand": "echo redirects-only",
+  "buildCommand": "echo redirects-only",
+  "outputDirectory": "redirect-site",
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://www.getjunkcommand.com",
+      "statusCode": 301
+    },
+    {
+      "source": "/estimate",
+      "destination": "https://www.getjunkcommand.com/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/estimate/",
+      "destination": "https://www.getjunkcommand.com/contact",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/estate-cleanouts",
+      "destination": "https://www.getjunkcommand.com/estate-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/estate-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/estate-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/garage-barn-cleanouts",
+      "destination": "https://www.getjunkcommand.com/garage-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/garage-barn-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/garage-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/hoarding-cleanouts",
+      "destination": "https://www.getjunkcommand.com/property-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/hoarding-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/property-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/property-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/property-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/rental-property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/property-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/rental-property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/property-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/whole-home-cleanouts",
+      "destination": "https://www.getjunkcommand.com/property-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/whole-home-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/property-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/pre-sale-property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/estate-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/pre-sale-property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/estate-cleanout",
+      "statusCode": 301
+    },
+    {
+      "source": "/services",
+      "destination": "https://www.getjunkcommand.com",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/",
+      "destination": "https://www.getjunkcommand.com",
+      "statusCode": 301
+    },
+    {
+      "source": "/about",
+      "destination": "https://www.getjunkcommand.com/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/about/",
+      "destination": "https://www.getjunkcommand.com/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/partners",
+      "destination": "https://www.getjunkcommand.com/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/partners/",
+      "destination": "https://www.getjunkcommand.com/about",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq",
+      "destination": "https://www.getjunkcommand.com",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/",
+      "destination": "https://www.getjunkcommand.com",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas",
+      "destination": "https://www.getjunkcommand.com",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/",
+      "destination": "https://www.getjunkcommand.com",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/port-huron",
+      "destination": "https://www.getjunkcommand.com/service-areas/port-huron",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/port-huron/",
+      "destination": "https://www.getjunkcommand.com/service-areas/port-huron",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marysville",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marysville/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/fort-gratiot",
+      "destination": "https://www.getjunkcommand.com/service-areas/fort-gratiot",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/fort-gratiot/",
+      "destination": "https://www.getjunkcommand.com/service-areas/fort-gratiot",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/st-clair",
+      "destination": "https://www.getjunkcommand.com/service-areas/st-clair",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/st-clair/",
+      "destination": "https://www.getjunkcommand.com/service-areas/st-clair",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/kimball",
+      "destination": "https://www.getjunkcommand.com/service-areas/kimball-township",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/kimball/",
+      "destination": "https://www.getjunkcommand.com/service-areas/kimball-township",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/richmond",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/richmond/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marine-city",
+      "destination": "https://www.getjunkcommand.com/service-areas/marine-city",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marine-city/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marine-city",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/port-huron/property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/port-huron",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/port-huron/property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/port-huron",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/port-huron/hoarding-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/port-huron",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/port-huron/hoarding-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/port-huron",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marysville/property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marysville/property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marysville/hoarding-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marysville/hoarding-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/kimball/property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/kimball-township",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/kimball/property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/kimball-township",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/kimball/hoarding-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/kimball-township",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/kimball/hoarding-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/kimball-township",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/st-clair/property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/st-clair",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/st-clair/property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/st-clair",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/st-clair/hoarding-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/st-clair",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/st-clair/hoarding-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/st-clair",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/richmond/property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/richmond/property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/richmond/hoarding-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/richmond/hoarding-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marysville",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marine-city/property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/marine-city",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marine-city/property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marine-city",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marine-city/hoarding-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/marine-city",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/marine-city/hoarding-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/marine-city",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/fort-gratiot/property-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/fort-gratiot",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/fort-gratiot/property-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/fort-gratiot",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/fort-gratiot/hoarding-cleanouts",
+      "destination": "https://www.getjunkcommand.com/service-areas/fort-gratiot",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/fort-gratiot/hoarding-cleanouts/",
+      "destination": "https://www.getjunkcommand.com/service-areas/fort-gratiot",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://www.getjunkcommand.com",
+      "statusCode": 301
+    }
+  ]
+}
